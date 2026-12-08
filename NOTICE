@@ -1,0 +1,24 @@
+Musicdl-Desktop is an independent, noncommercial derivative interface built on
+top of CharlesPikachu/musicdl.
+
+Upstream project:
+https://github.com/CharlesPikachu/musicdl
+
+Upstream author:
+Zhenchao Jin (CharlesPikachu)
+
+Upstream copyright:
+Copyright (c) 2018-2026 CharlesPikachu
+
+The upstream project is distributed under the PolyForm Noncommercial License
+1.0.0. A copy is included in this repository as LICENSE.
+
+This repository intentionally does not distribute compiled executables or a
+derivative packaged distribution. Users build and run the source locally for
+noncommercial purposes. Any public redistribution of a packaged executable
+requires permission from the upstream copyright holder.
+
+Musicdl-Desktop is not affiliated with or endorsed by CharlesPikachu.
+
+All music, cover art, lyrics, and related metadata remain the property of their
+respective rights holders. This software does not host any media files.

@@ -1,0 +1,7 @@
+musicdl==2.14.2
+Flask>=3.0
+Werkzeug>=3.0
+requests>=2.31
+pywebview>=6.0
+pythonnet>=3.0
+av==16.1.0

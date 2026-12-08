@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Runtime data and generated media must never be committed.
+downloads/
+favorites/
+logs/
+musicdl_outputs/
+*.exe
+*.zip
+
+# Local editor and OS files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
